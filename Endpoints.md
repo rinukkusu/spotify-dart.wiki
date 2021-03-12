@@ -6,7 +6,7 @@
 
 * [Get Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-album)
 * [Get multiple Albums](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-albums)
-* [`Get Tracks of an Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-albums-tracks)
+* [Get Tracks of an Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-albums-tracks)
 
 ### Artists API
 
