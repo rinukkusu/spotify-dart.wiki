@@ -3,13 +3,18 @@
 ## Implemented Endpoints (the categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index))
 All listed endpoints that link to the spotify documentation are implemented.
 
-### Albums API
+### Albums
 
 * [x] [Get Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-album)
 * [x] [Get multiple Albums](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-albums)
 * [x] [Get Tracks of an Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-albums-tracks)
+* [x] [Get User's Saved Albums](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-users-saved-albums)
+* [x] [Save Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-albums-user)
+* [x] [Remove Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-albums-user)
+* [x] [Check User's Saved Albums](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-albums)
 
-### Artists API
+
+### Artists
 
 * [x] [Get an Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artist)
 * [x] [Get Artists Top Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-top-tracks)
@@ -18,60 +23,55 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Get related Artists of an Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-related-artists)
 * [x] [Get an Artist's Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-albums)
 
-### Browse API
+### Categories
 
-* [x] [Get Categories](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-categories)
-* [x] [Get a Category](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-category)
+* [x] [Get several browse categories](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-categories)
+* [x] [Get a category](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-category)
 * [x] [Get Recommendations](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recommendations)
 * [ ] Get recommendation genres
-* [ ] Get all featured playlists
-* [ ] Get a category's playlists
 
-### Episodes API
+### Episodes
 
 * [ ] Get multiple episodes
 * [ ] Get an Episode
+* [ ] Save Episodes for User
+* [ ] Remove User's Saved Episodes
+* [ ] Check User's Saved Episodes
 
-### Follow API
+### Users
 
 * [x] [Follow Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-follow-artists-users)
 * [x] [Follow Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-follow-playlist)
 * [x] [Unfollow Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-unfollow-playlist)
-* [ ] Check if Users Follow a Playlist
+* [x] [Check if Users Follow a Playlist](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-if-user-follows-playlist)
+* [x] [Check if Users Follow Artist or Users](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-current-user-follows)
 * [ ] Get User's Followed Artists
-* [ ] Follow Artists or Users
-* [ ] Unfollow Artists or Users
+* [x] [Follow Artists or Users](https://developer.spotify.com/documentation/web-api/reference/#/operations/follow-artists-users)
+* [x] [Unfollow Artists or Users](https://developer.spotify.com/documentation/web-api/reference/#/operations/unfollow-artists-users)
 * [ ] Get Following State for Artists/Users
+* [x] [Get a User's Top Items](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-top-artists-and-tracks)
+* [x] [Get Current User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-current-users-profile)
+* [x] [Get a User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-profile)
 
-### Library API
 
-* [ ] Get User's Saved Albums
-* [ ] Save Albums for Current User
-* [ ] Remove Albums for Current User
-* [ ] Check User's Saved Albums
-* [ ] Get User's Saved Tracks
-* [ ] Save Tracks for User
-* [ ] Remove User's Saved Tracks
-* [ ] Check User's Saved Tracks
+### Tracks
+
+* [x] [Get a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-track)
+* [x] [Get Audio Features for Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
+* [x] [Get Audio Features for a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-audio-features)
+* [ ] Get Audio Analysis for a Track
+* [x] [Get User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-users-saved-tracks)
+* [x] [Save Tracks for User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-tracks-user)
+* [x] [Remove User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-tracks-user)
+* [x] [Check User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-tracks)
 * [x] [Get User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-saved-shows)
-* [ ] Save Episodes for User
-* [ ] Remove User's Saved Episodes
-* [ ] Check User's Saved Episodes
-* [ ] Get User's Saved Shows
-* [ ] Save Shows for Current User
-* [ ] Remove User's Saved Shows
-* [ ] Check User's Saved Shows
+* [x] [Get Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-tracks)
 
-
-### Markets API
+### Markets 
 
 * [ ] Get Available Markets
 
-### Personalization API
-
-* [x] [Get a User's Top Artists and Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-top-artists-and-tracks)
-
-### Player API
+### Player
 
 * [ ] Get Information About The User's Current Playback (currently in review)
 * [ ] Transfer a User's Playback
@@ -88,7 +88,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Get Current User's Recently Played Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recently-played)
 * [ ] Add an item to queue
 
-### Playlists API
+### Playlists
 
 * [x] [Get a List of Current User's Playlists](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-list-of-current-users-playlists)
 * [ ] Get a List of a User's Playlists
@@ -101,27 +101,19 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Remove Items from a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-remove-tracks-playlist)
 * [ ] Get a Playlist Cover Image
 * [ ] Upload a Custom Playlist Cover Image
+* [ ] Get all featured playlists
+* [ ] Get a category's playlists
 
-### Search API
+### Search
 
 * [x] [Search for an item](https://developer.spotify.com/documentation/web-api/reference/#endpoint-search)
 
-### Shows API
+### Shows
 
 * [x] [Get Multiple Shows](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-shows)
 * [x] [Get a Show](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-show)
 * [x] [Get Show's Episodes](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-shows-episodes)
-
-### Tracks API
-
-* [x] [Get Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-tracks)
-* [x] [Get a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-track)
-* [x] [Get Audio Features for Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
-* [x] [Get Audio Features for a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-audio-features)
-* [ ] Get Audio Analysis for a Track
-
-
-### Users Profile API
-
-* [x] [Get Current User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-current-users-profile)
-* [x] [Get a User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-profile)
+* [ ] Get User's Saved Shows
+* [ ] Save Shows for Current User
+* [ ] Remove User's Saved Shows
+* [ ] Check User's Saved Shows
