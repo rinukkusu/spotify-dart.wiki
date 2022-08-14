@@ -45,10 +45,10 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Unfollow Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-unfollow-playlist)
 * [x] [Check if Users Follow a Playlist](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-if-user-follows-playlist)
 * [x] [Check if Users Follow Artist or Users](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-current-user-follows)
-* [ ] Get User's Followed Artists
+* [x] [Get User's Followed Artists](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-followed)
 * [x] [Follow Artists or Users](https://developer.spotify.com/documentation/web-api/reference/#/operations/follow-artists-users)
 * [x] [Unfollow Artists or Users](https://developer.spotify.com/documentation/web-api/reference/#/operations/unfollow-artists-users)
-* [ ] Get Following State for Artists/Users
+* [x] [Check If User Follows Artists or Users](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-current-user-follows)
 * [x] [Get a User's Top Items](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-top-artists-and-tracks)
 * [x] [Get Current User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-current-users-profile)
 * [x] [Get a User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-profile)
