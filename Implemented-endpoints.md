@@ -12,7 +12,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Save Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-albums-user)
 * [x] [Remove Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-albums-user)
 * [x] [Check User's Saved Albums](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-albums)
-
+* [ ] Get new releases
 
 ### Artists
 
