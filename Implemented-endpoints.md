@@ -91,8 +91,8 @@ All listed endpoints that link to the spotify documentation are implemented.
 ### Playlists
 
 * [x] [Get a List of Current User's Playlists](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-list-of-current-users-playlists)
-* [ ] Get a List of a User's Playlists
-* [x] [Create a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-create-playlist)
+* [x] [Get a List of a User's Playlists](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-list-users-playlists)
+* [x] [Create a Playlist](https://developer.spotify.com/documentation/web-api/reference/#/operations/create-playlist)
 * [x] [Get a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-playlist)
 * [ ] Change a Playlist's Details
 * [x] [Get a Playlist's Items](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-playlists-tracks)
