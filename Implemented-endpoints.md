@@ -27,8 +27,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 
 * [x] [Get several browse categories](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-categories)
 * [x] [Get a category](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-category)
-* [x] [Get Recommendations](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recommendations)
-* [ ] Get recommendation genres
+* [x] [Get Recommendation Genres](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-recommendation-genres)
 
 ### Episodes
 
