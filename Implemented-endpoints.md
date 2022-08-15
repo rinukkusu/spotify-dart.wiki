@@ -66,6 +66,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Check User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-tracks)
 * [x] [Get User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-saved-shows)
 * [x] [Get Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-tracks)
+* [ ] Get recommended tracks
 
 ### Markets 
 
