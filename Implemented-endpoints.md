@@ -12,7 +12,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Save Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-albums-user)
 * [x] [Remove Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-albums-user)
 * [x] [Check User's Saved Albums](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-albums)
-* [ ] Get new releases
+* [x] [Get new releases](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-new-releases)
 
 ### Artists
 
@@ -86,7 +86,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [ ] Set Volume For User's Playback
 * [ ] Toggle Shuffle For User’s Playback (currently in review)
 * [x] [Get Current User's Recently Played Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recently-played)
-* [ ] Add an item to queue
+* [x] [Add an item to queue](https://developer.spotify.com/documentation/web-api/reference/#/operations/add-to-queue)
 
 ### Playlists
 
