@@ -113,7 +113,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [x] [Get Multiple Shows](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-shows)
 * [x] [Get a Show](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-show)
 * [x] [Get Show's Episodes](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-shows-episodes)
-* [ ] Get User's Saved Shows
+* [x] [Get User's Saved Shows](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-users-saved-shows)
 * [ ] Save Shows for Current User
 * [ ] Remove User's Saved Shows
 * [ ] Check User's Saved Shows
