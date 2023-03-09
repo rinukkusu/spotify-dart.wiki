@@ -84,7 +84,7 @@ All listed endpoints that link to the spotify documentation are implemented.
 * [ ] Seek To Position In Currently Playing Track
 * [ ] Set Repeat Mode On User’s Playback
 * [ ] Set Volume For User's Playback
-* [ ] Toggle Shuffle For User’s Playback (currently in review)
+* [x] [Toggle Shuffle For User’s Playback](https://developer.spotify.com/documentation/web-api/reference/#/operations/toggle-shuffle-for-users-playback)
 * [x] [Get Current User's Recently Played Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recently-played)
 * [x] [Add an item to queue](https://developer.spotify.com/documentation/web-api/reference/#/operations/add-to-queue)
 
