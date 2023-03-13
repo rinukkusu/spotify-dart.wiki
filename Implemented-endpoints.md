@@ -31,8 +31,8 @@ All listed endpoints that link to the spotify documentation are implemented.
 
 ### Episodes
 
-* [ ] Get multiple episodes
-* [ ] Get an Episode
+* [x] Get multiple episodes
+* [x] Get an Episode
 * [ ] Save Episodes for User
 * [ ] Remove User's Saved Episodes
 * [ ] Check User's Saved Episodes
@@ -73,17 +73,17 @@ All listed endpoints that link to the spotify documentation are implemented.
 
 ### Player
 
-* [ ] Get Information About The User's Current Playback (currently in review)
+* [x] Get Information About The User's Current Playback
 * [ ] Transfer a User's Playback
 * [x] [Get a User's Available Devices](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-users-available-devices)
 * [x] [Get the User's Currently Playing Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-the-users-currently-playing-track)
-* [ ] Start/Resume a User's Playback
-* [ ] Pause a User's Playback
-* [ ] Skip User’s Playback To Next Track
-* [ ] Skip User’s Playback To Previous Track
-* [ ] Seek To Position In Currently Playing Track
-* [ ] Set Repeat Mode On User’s Playback
-* [ ] Set Volume For User's Playback
+* [x] Start/Resume a User's Playback
+* [x] Pause a User's Playback
+* [x] Skip User’s Playback To Next Track
+* [x] Skip User’s Playback To Previous Track
+* [x] Seek To Position In Currently Playing Track
+* [x] Set Repeat Mode On User’s Playback
+* [x] Set Volume For User's Playback
 * [x] [Toggle Shuffle For User’s Playback](https://developer.spotify.com/documentation/web-api/reference/#/operations/toggle-shuffle-for-users-playback)
 * [x] [Get Current User's Recently Played Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recently-played)
 * [x] [Add an item to queue](https://developer.spotify.com/documentation/web-api/reference/#/operations/add-to-queue)
