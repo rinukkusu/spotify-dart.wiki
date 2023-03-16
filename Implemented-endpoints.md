@@ -33,9 +33,9 @@ All listed endpoints that link to the spotify documentation are implemented.
 
 * [x] Get multiple episodes
 * [x] Get an Episode
-* [ ] Save Episodes for User
-* [ ] Remove User's Saved Episodes
-* [ ] Check User's Saved Episodes
+* [x] Save Episodes for User
+* [x] Remove User's Saved Episodes
+* [x] Check User's Saved Episodes
 
 ### Users
 
