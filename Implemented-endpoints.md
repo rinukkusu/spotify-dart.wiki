@@ -94,15 +94,15 @@ All listed endpoints that are checked are implemented.
 * [x] [Get a List of a User's Playlists](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-list-users-playlists)
 * [x] [Create a Playlist](https://developer.spotify.com/documentation/web-api/reference/#/operations/create-playlist)
 * [x] [Get a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-playlist)
-* [ ] Change a Playlist's Details
+* [x] Change a Playlist's Details
 * [x] [Get a Playlist's Items](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-playlists-tracks)
 * [x] [Add Items to a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-add-tracks-to-playlist)
 * [ ] Reorder or Replace a Playlist's Items
 * [x] [Remove Items from a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-remove-tracks-playlist)
 * [ ] Get a Playlist Cover Image
-* [ ] Upload a Custom Playlist Cover Image
-* [ ] Get all featured playlists
-* [ ] Get a category's playlists
+* [x] Upload a Custom Playlist Cover Image
+* [x] Get all featured playlists
+* [x] Get a category's playlists
 
 ### Search
 
