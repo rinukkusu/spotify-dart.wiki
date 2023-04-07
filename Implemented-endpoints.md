@@ -97,7 +97,7 @@ All listed endpoints that are checked are implemented.
 * [x] Change a Playlist's Details
 * [x] [Get a Playlist's Items](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-playlists-tracks)
 * [x] [Add Items to a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-add-tracks-to-playlist)
-* [ ] Reorder or Replace a Playlist's Items
+* [x] Reorder or Replace a Playlist's Items
 * [x] [Remove Items from a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-remove-tracks-playlist)
 * [x] Get a Playlist Cover Image
 * [x] Upload a Custom Playlist Cover Image
