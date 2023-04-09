@@ -1,4 +1,4 @@
-# Welcome to the spotify-dart wiki
+Welcome to the spotify-dart wiki
 
 ## Implemented Endpoints
 
