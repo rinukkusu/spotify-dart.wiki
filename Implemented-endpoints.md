@@ -66,7 +66,7 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details>
+<details open>
 
 <summary>Tracks</summary>
 
@@ -84,13 +84,15 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details><summary>Markets</summary>
+<details open>
+<summary>Markets</summary>
 
 * [ ] Get Available Markets
 
 </details>
 
-<details><summary>Player</summary>
+<details open>
+<summary>Player</summary>
 
 * [x] Get Information About The User's Current Playback
 * [ ] Transfer a User's Playback
