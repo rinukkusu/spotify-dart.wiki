@@ -1,6 +1,5 @@
-# Welcome to the spotify-dart wiki!
+The categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index))
 
-## Implemented Endpoints (the categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index))
 All listed endpoints that are checked are implemented.
 
 ### Albums
