@@ -1,4 +1,4 @@
-The categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index))
+The categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index)
 
 All listed endpoints that are checked are implemented.
 
