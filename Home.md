@@ -2,11 +2,11 @@ Welcome to the spotify-dart wiki
 
 ## Implemented Endpoints
 
-The categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index)
+The categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index). All listed endpoints that are checked are implemented.
 
-All listed endpoints that are checked are implemented.
+<details>
 
-### Albums
+<summary>Albums (fully supported)</summary>
 
 * [x] [Get Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-album)
 * [x] [Get multiple Albums](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-albums)
@@ -17,7 +17,10 @@ All listed endpoints that are checked are implemented.
 * [x] [Check User's Saved Albums](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-albums)
 * [x] [Get new releases](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-new-releases)
 
-### Artists
+</details>
+
+<details>
+<summary>Artists (fully supported)</summary>
 
 * [x] [Get an Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artist)
 * [x] [Get Artists Top Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-top-tracks)
@@ -26,13 +29,20 @@ All listed endpoints that are checked are implemented.
 * [x] [Get related Artists of an Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-related-artists)
 * [x] [Get an Artist's Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-albums)
 
-### Categories
+</details>
+
+<details>
+<summary>Categories (fully supported)</summary>
 
 * [x] [Get several browse categories](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-categories)
 * [x] [Get a category](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-category)
 * [x] [Get Recommendation](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-recommendations)
 
-### Episodes
+</details>
+
+<details>
+
+<summary>Episodes (fully supported)</summary>
 
 * [x] Get multiple episodes
 * [x] Get an Episode
@@ -40,7 +50,10 @@ All listed endpoints that are checked are implemented.
 * [x] Remove User's Saved Episodes
 * [x] Check User's Saved Episodes
 
-### Users
+</details>
+
+<details>
+<summary>Users (fully supported)</summary>
 
 * [x] [Follow Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-follow-artists-users)
 * [x] [Follow Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-follow-playlist)
@@ -55,8 +68,11 @@ All listed endpoints that are checked are implemented.
 * [x] [Get Current User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-current-users-profile)
 * [x] [Get a User's Profile](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-profile)
 
+</details>
 
-### Tracks
+<details>
+
+<summary>Tracks</summary>
 
 * [x] [Get a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-track)
 * [x] [Get Audio Features for Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
@@ -70,11 +86,15 @@ All listed endpoints that are checked are implemented.
 * [x] [Get Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-tracks)
 * [ ] Get recommended tracks
 
-### Markets 
+</details>
+
+<details><summary>Markets</summary>
 
 * [ ] Get Available Markets
 
-### Player
+</details>
+
+<details><summary>Player</summary>
 
 * [x] Get Information About The User's Current Playback
 * [ ] Transfer a User's Playback
@@ -91,7 +111,10 @@ All listed endpoints that are checked are implemented.
 * [x] [Get Current User's Recently Played Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recently-played)
 * [x] [Add an item to queue](https://developer.spotify.com/documentation/web-api/reference/#/operations/add-to-queue)
 
-### Playlists
+</details>
+
+<details><summary>Playlists (fully supported)</summary>
+
 
 * [x] [Get a List of Current User's Playlists](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-list-of-current-users-playlists)
 * [x] [Get a List of a User's Playlists](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-list-users-playlists)
@@ -107,11 +130,14 @@ All listed endpoints that are checked are implemented.
 * [x] Get all featured playlists
 * [x] Get a category's playlists
 
-### Search
+</details>
+
+<details><summary>Search (fully supported)</summary>
 
 * [x] [Search for an item](https://developer.spotify.com/documentation/web-api/reference/#endpoint-search)
 
-### Shows
+</details>
+<details><summary>Shows (fully supported)</summary>
 
 * [x] [Get Multiple Shows](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-shows)
 * [x] [Get a Show](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-show)
@@ -120,5 +146,7 @@ All listed endpoints that are checked are implemented.
 * [x] [Save Shows for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-shows-user)
 * [x] [Remove User's Saved Shows](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-shows-user)
 * [x] [Check User's Saved Shows](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-shows)
+
+</details>
 
 ## Authorization
