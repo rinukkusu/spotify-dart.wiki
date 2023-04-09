@@ -151,7 +151,7 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 
 ## Authorization
-#### Client Credentials Flow
+### Client Credentials Flow
 This flow is recommended when you only need access to public Spotify data. It cannot be used to access or manage a user's private data.
 
 ```dart
@@ -160,7 +160,7 @@ final spotify = SpotifyApi(credentials);
 ```
 See the [wiki](https://github.com/rinukkusu/spotify-dart/wiki) for a list of implemented API endpoints.
 
-#### Authorization Code Flow
+### Authorization Code Flow
 This flow is suitable for long-running applications when you need to access or manage a user's private data. The Authorization Code Flow is a complex process, so it's highly recommended to read through [Spotify's Authorization Guide][spotify_auth] before attempting. Note that this package simplifies the creation of the authorization URI and the process of requesting tokens after receiving an authorization code.
 
 ```dart
@@ -240,7 +240,7 @@ final spotify = SpotifyApi.fromAuthCodeGrant(grant, responseUri);
   For Dart apps, the best approach depends on the available options for accessing a browser. In general, you'll need to launch the authorization URI through the client's browser and listen for the redirect URI.
 </details>
 
-#### Refreshing Using Serverside Code Flow
+### Refreshing Using Serverside Code Flow
 When using the Authorization Code Flow where the client requests a code and is exchanged on the server for the access token and refresh token, a custom client needs to be instantiated to handle the refreshing (as there is no client secret present within the application).
 
 In this flow, you will have to manually save the user's access token and refresh token somewhere (secure storage on device or serverside).
@@ -266,7 +266,7 @@ Where you replace:
   * `YOUR_REFRESH_TOKEN`: Cached refresh token 
   * `YOUR_SPOTIFY_CLIENT_ID`: The client identifier of your application
 
-#### Saved Credentials Flow
+### Saved Credentials Flow
 No one wants to redo the Authorization Code Flow for every login or app start. If you save your credentials somewhere while authenticated, you can reconnect to Spotify later by passing those credentials into the constructor. If the access token is expired at this point, the credentials will be automatically refreshed. If the refresh token has been revoked for any reason, an exception will be thrown and you'll need to reauthenticate through another flow.
 
 ```dart
