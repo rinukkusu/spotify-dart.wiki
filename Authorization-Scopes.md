@@ -2,7 +2,8 @@ The `AuthorizationScopes` are split into multiple subclasses. They reflect the [
 
 <details>
 <summary><code>AuthorizationScope.user</code></summary>
-covers the following methods:
+
+Methods covered:
 
 ```dart
 spotify.search.get()
@@ -12,7 +13,8 @@ spotify.me.get()
 
 <details>
 <summary><code>AuthorizationScope.playlist</code></summary>
-covers the following methods:
+
+Methods covered:
 
 ```dart
 spotify.playlists.followedBy()
@@ -37,7 +39,8 @@ spotify.playlists.updatePlaylistImage()
 
 <details>
 <summary><code>AuthorizationScope.images</code></summary>
-covers the following methods:
+
+Methods covered:
 
 ```dart
 spotify.playlists.updatePlaylistImage()
@@ -68,7 +71,8 @@ spotify.player.queue()
 
 <details>
 <summary><code>AuthorizationScope.library</code></summary>
-covers the following methods:
+
+Methods covered:
 
 ```dart
 spotify.me.savedEpisodes()
@@ -92,7 +96,8 @@ spotify.tracksMe.removeOne()
 
 <details>
 <summary><code>AuthorizationScope.listen</code></summary>
-covers the following methods:
+
+Methods covered:
 
 ```dart
 spotify.episodes.get()
@@ -110,7 +115,7 @@ spotify.player.currentlyPlaying()
 <details>
 <summary><code>AuthorizationScope.follow</code></summary>
 
-covers the following methods:
+Methods covered:
 
 ```dart
 spotify.me.isFollowing()
