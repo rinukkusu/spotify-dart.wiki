@@ -1,20 +1,13 @@
 The `AuthorizationScopes` are split into multiple subclasses. They reflect the [spotify scope documentation](https://developer.spotify.com/documentation/web-api/concepts/scopes). This wiki lists all the methods, which are involved in the `AuthorizationScope`.
 
-<details>
-<summary><code>AuthorizationScope.user</code></summary>
-
-Methods covered:
+### `AuthorizationScope.user`
 
 ```dart
 spotify.search.get()
 spotify.me.get()
 ```
-</details>
 
-<details>
-<summary><code>AuthorizationScope.playlist</code></summary>
-
-Methods covered:
+### `AuthorizationScope.playlist`
 
 ```dart
 spotify.playlists.followedBy()
@@ -34,22 +27,12 @@ spotify.playlists.replace()
 spotify.playlists.reorder()
 spotify.playlists.updatePlaylistImage()
 ```
-
-</details>
-
-<details>
-<summary><code>AuthorizationScope.images</code></summary>
-
-Methods covered:
+### `AuthorizationScope.images`
 
 ```dart
 spotify.playlists.updatePlaylistImage()
 ```
-</details>
-
-<details>
-<summary><code>AuthorizationScope.connect</code></summary>
-covers the following methods:
+### `AuthorizationScope.connect`
 
 ```dart
 spotify.player.devices()
@@ -66,13 +49,7 @@ spotify.player.addToQueue()
 spotify.player.currentlyPlaying()
 spotify.player.queue()
 ```
-
-</details>
-
-<details>
-<summary><code>AuthorizationScope.library</code></summary>
-
-Methods covered:
+### `AuthorizationScope.library`
 
 ```dart
 spotify.me.savedEpisodes()
@@ -91,13 +68,7 @@ spotify.tracksMe.save()
 spotify.tracksMe.remove()
 spotify.tracksMe.removeOne()
 ```
-
-</details>
-
-<details>
-<summary><code>AuthorizationScope.listen</code></summary>
-
-Methods covered:
+### `AuthorizationScope.listen`
 
 ```dart
 spotify.episodes.get()
@@ -109,13 +80,7 @@ spotify.me.topTracks()
 spotify.me.topArtists()
 spotify.player.currentlyPlaying()
 ```
-</details>
-
-
-<details>
-<summary><code>AuthorizationScope.follow</code></summary>
-
-Methods covered:
+### `AuthorizationScope.follow`
 
 ```dart
 spotify.me.isFollowing()
@@ -123,4 +88,3 @@ spotify.me.following()
 spotify.me.follow()
 spotify.me.unfollow()
 ```
-</details>
