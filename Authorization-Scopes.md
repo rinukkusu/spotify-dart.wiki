@@ -1,4 +1,4 @@
-The `AuthorizationScopes` are split into multiple subclasses. They reflect the [spotify scope documentation](https://developer.spotify.com/documentation/web-api/concepts/scopes). This wiki lists all the methods, which are involved in the `AuthorizationScope`.
+The `AuthorizationScopes` are split into multiple subclasses. They reflect the [spotify scope documentation](https://developer.spotify.com/documentation/web-api/concepts/scopes). This wiki lists all the methods, which are involved in the `AuthorizationScope`. For more detailed documentation, check out the [api reference](https://pub.dev/documentation/spotify/latest/spotify/spotify-library.html).
 
 ### `AuthorizationScope.user`
 
