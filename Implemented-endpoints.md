@@ -66,9 +66,9 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details>
+<details open>
 
-<summary>Tracks (fully supported)</summary>
+<summary>Tracks</summary>
 
 * [x] [Get a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-track)
 * [x] [Get Audio Features for Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
