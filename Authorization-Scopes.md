@@ -48,6 +48,7 @@ spotify.player.startOrResume()
 spotify.player.addToQueue()
 spotify.player.currentlyPlaying()
 spotify.player.queue()
+spotify.player.transfer()
 ```
 ### `AuthorizationScope.library`
 
