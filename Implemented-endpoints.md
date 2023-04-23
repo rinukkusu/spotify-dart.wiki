@@ -66,14 +66,14 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details open>
+<details>
 
-<summary>Tracks</summary>
+<summary>Tracks (fully supported)</summary>
 
 * [x] [Get a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-track)
 * [x] [Get Audio Features for Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
 * [x] [Get Audio Features for a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-audio-features)
-* [ ] Get Audio Analysis for a Track
+* [x] Get Audio Analysis for a Track
 * [x] [Get User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-users-saved-tracks)
 * [x] [Save Tracks for User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-tracks-user)
 * [x] [Remove User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-tracks-user)
@@ -91,11 +91,11 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details open>
-<summary>Player</summary>
+<details>
+<summary>Player (fully supported)</summary>
 
 * [x] Get Information About The User's Current Playback
-* [ ] Transfer a User's Playback
+* [x] Transfer a User's Playback
 * [x] [Get a User's Available Devices](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-users-available-devices)
 * [x] [Get the User's Currently Playing Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-the-users-currently-playing-track)
 * [x] Start/Resume a User's Playback
