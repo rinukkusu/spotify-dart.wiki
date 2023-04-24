@@ -66,9 +66,9 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details open>
+<details>
 
-<summary>Tracks</summary>
+<summary>Tracks (fully supported)</summary>
 
 * [x] [Get a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-track)
 * [x] [Get Audio Features for Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
@@ -80,7 +80,7 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 * [x] [Check User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-tracks)
 * [x] [Get User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-saved-shows)
 * [x] [Get Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-tracks)
-* [ ] Get recommended tracks
+* [x] Get recommended tracks
 
 </details>
 
