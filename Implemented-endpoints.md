@@ -84,10 +84,10 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details open>
-<summary>Markets</summary>
+<details>
+<summary>Markets (fully supported)</summary>
 
-* [ ] Get Available Markets
+* [x] Get Available Markets
 
 </details>
 
