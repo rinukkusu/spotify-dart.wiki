@@ -36,6 +36,15 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
+<details open>
+
+<summary>Chapters</summary>
+
+* [ ] Get a Chapter
+* [ ] Get several Chapters
+
+</details>
+
 <details>
 
 <summary>Episodes (fully supported)</summary>
