@@ -27,6 +27,20 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
+<details open>
+
+<summary>Audiobooks</summary>
+
+* [ ] Get an audiobook
+* [ ] Get several audiobooks
+* [ ] Get audiobook chapters
+* [ ] Get user's saved audiobooks
+* [ ] Save Audiobooks for Current User
+* [ ] Remove User's Saved Audiobooks
+* [ ] Check User's Saved Audiobooks 
+
+</details>
+
 <details>
 <summary>Categories (fully supported)</summary>
 
