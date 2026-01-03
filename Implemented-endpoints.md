@@ -1,5 +1,7 @@
 The categories reflect the [spotify reference index](https://developer.spotify.com/documentation/web-api/reference/#reference-index). All listed endpoints that are checked are implemented.
 
+**Note, that the deprecated endpoints might not work in the future, as they will be shut down by spotify.**
+
 <details>
 
 <summary>Albums (fully supported)</summary>
@@ -20,7 +22,7 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 * [x] [Get an Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artist)
 * [x] [Get Artists Top Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-top-tracks)
-* [x] [Get Related Artists](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-related-artists)
+* [x] [Get Related Artists (deprecated by spotify)](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-related-artists)
 * [x] [Get muliple Artists](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-artists)
 * [x] [Get related Artists of an Artist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-related-artists)
 * [x] [Get an Artist's Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-artists-albums)
@@ -46,7 +48,7 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 * [x] [Get several browse categories](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-categories)
 * [x] [Get a category](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-a-category)
-* [x] [Get Recommendation](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-recommendations)
+* [x] [Get Recommendation (deprecated by spotify)](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-recommendations)
 
 </details>
 
@@ -94,16 +96,16 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 <summary>Tracks (fully supported)</summary>
 
 * [x] [Get a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-track)
-* [x] [Get Audio Features for Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
-* [x] [Get Audio Features for a Track](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-audio-features)
-* [x] Get Audio Analysis for a Track
+* [x] [Get Audio Features for Several Tracks (deprecated by spotify)](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-audio-features)
+* [x] [Get Audio Features for a Track (deprecated by spotify)](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-audio-features)
+* [x] Get Audio Analysis for a Track (deprecated by spotify)
 * [x] [Get User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-users-saved-tracks)
 * [x] [Save Tracks for User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-tracks-user)
 * [x] [Remove User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-tracks-user)
 * [x] [Check User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-tracks)
 * [x] [Get User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-saved-shows)
 * [x] [Get Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-tracks)
-* [x] Get recommended tracks
+* [x] Get recommended tracks (deprecated by spotify)
 
 </details>
 
@@ -148,8 +150,8 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 * [x] [Remove Items from a Playlist](https://developer.spotify.com/documentation/web-api/reference/#endpoint-remove-tracks-playlist)
 * [x] Get a Playlist Cover Image
 * [x] Upload a Custom Playlist Cover Image
-* [x] Get all featured playlists
-* [x] Get a category's playlists
+* [x] Get all featured playlists (deprecated by spotify)
+* [x] Get a category's playlists (deprecated by spotify)
 
 </details>
 
