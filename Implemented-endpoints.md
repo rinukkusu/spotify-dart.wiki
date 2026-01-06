@@ -29,17 +29,17 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details open>
+<details>
 
-<summary>Audiobooks</summary>
+<summary>Audiobooks (fully supported)</summary>
 
-* [ ] Get an audiobook
-* [ ] Get several audiobooks
-* [ ] Get audiobook chapters
-* [ ] Get user's saved audiobooks
-* [ ] Save Audiobooks for Current User
-* [ ] Remove User's Saved Audiobooks
-* [ ] Check User's Saved Audiobooks 
+* [x] [Get an Audiobook](https://developer.spotify.com/documentation/web-api/reference/get-an-audiobook)
+* [x] [Get Several Audiobooks](https://developer.spotify.com/documentation/web-api/reference/get-multiple-audiobooks)
+* [x] [Get Audiobook Chapters](https://developer.spotify.com/documentation/web-api/reference/get-audiobook-chapters)
+* [x] [Get User's Saved Audiobooks](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-audiobooks)
+* [x] [Save Audiobooks for Current User](https://developer.spotify.com/documentation/web-api/reference/save-audiobooks-user)
+* [x] [Remove User's Saved Audiobooks](https://developer.spotify.com/documentation/web-api/reference/remove-audiobooks-user)
+* [x] [Check User's Saved Audiobooks](https://developer.spotify.com/documentation/web-api/reference/check-users-saved-audiobooks)
 
 </details>
 
@@ -52,12 +52,12 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 </details>
 
-<details open>
+<details>
 
-<summary>Chapters</summary>
+<summary>Chapters (fully supported)</summary>
 
-* [ ] Get a Chapter
-* [ ] Get several Chapters
+* [x] [Get a Chapter](https://developer.spotify.com/documentation/web-api/reference/get-a-chapter)
+* [x] [Get Several Chapters](https://developer.spotify.com/documentation/web-api/reference/get-several-chapters)
 
 </details>
 
@@ -65,11 +65,12 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 
 <summary>Episodes (fully supported)</summary>
 
-* [x] Get multiple episodes
-* [x] Get an Episode
-* [x] Save Episodes for User
-* [x] Remove User's Saved Episodes
-* [x] Check User's Saved Episodes
+* [x] [Get an Episode](https://developer.spotify.com/documentation/web-api/reference/get-an-episode)
+* [x] [Get Several Episodes](https://developer.spotify.com/documentation/web-api/reference/get-several-episodes)
+* [x] [Get User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/get-users-saved-episodes)
+* [x] [Save Episodes for User](https://developer.spotify.com/documentation/web-api/reference/save-episodes-user)
+* [x] [Remove User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/remove-episodes-user)
+* [x] [Check User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/check-users-saved-episodes)
 
 </details>
 
@@ -103,7 +104,6 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 * [x] [Save Tracks for User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-tracks-user)
 * [x] [Remove User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-tracks-user)
 * [x] [Check User's Saved Tracks](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-tracks)
-* [x] [Get User's Saved Episodes](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-users-saved-shows)
 * [x] [Get Several Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-several-tracks)
 * [x] Get recommended tracks (deprecated by spotify)
 
@@ -132,6 +132,7 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 * [x] Set Volume For User's Playback
 * [x] [Toggle Shuffle For User’s Playback](https://developer.spotify.com/documentation/web-api/reference/#/operations/toggle-shuffle-for-users-playback)
 * [x] [Get Current User's Recently Played Tracks](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-recently-played)
+* [x] [Get the User's Queue](https://developer.spotify.com/documentation/web-api/reference/get-queue)
 * [x] [Add an item to queue](https://developer.spotify.com/documentation/web-api/reference/#/operations/add-to-queue)
 
 </details>
