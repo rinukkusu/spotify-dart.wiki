@@ -10,8 +10,8 @@ The categories reflect the [spotify reference index](https://developer.spotify.c
 * [x] [Get multiple Albums](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-multiple-albums)
 * [x] [Get Tracks of an Album](https://developer.spotify.com/documentation/web-api/reference/#endpoint-get-an-albums-tracks)
 * [x] [Get User's Saved Albums](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-users-saved-albums)
-* [x] [Save Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-albums-user)
-* [x] [Remove Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-albums-user)
+* [x] <s>[Save Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/save-albums-user)</s>
+* [x] <s>[Remove Albums for Current User](https://developer.spotify.com/documentation/web-api/reference/#/operations/remove-albums-user)</s>
 * [x] [Check User's Saved Albums](https://developer.spotify.com/documentation/web-api/reference/#/operations/check-users-saved-albums)
 * [x] [Get new releases](https://developer.spotify.com/documentation/web-api/reference/#/operations/get-new-releases)
 
