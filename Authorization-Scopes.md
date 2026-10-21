@@ -1,4 +1,8 @@
-The `AuthorizationScopes` are split into multiple subclasses. They reflect the [spotify scope documentation](https://developer.spotify.com/documentation/web-api/concepts/scopes). This wiki lists all the methods, which are involved in the `AuthorizationScope`. For more detailed documentation, check out the [api reference](https://pub.dev/documentation/spotify/latest/spotify/spotify-library.html).
+# Authorization scopes
+
+`AuthorizationScope` is split into multiple subclasses that reflect the [Spotify scope documentation](https://developer.spotify.com/documentation/web-api/concepts/scopes). This page lists the methods associated with each scope group. For method parameters and return types, see the [API reference](https://pub.dev/documentation/spotify/latest/spotify/spotify-library.html).
+
+The library methods `save`, `remove`, and `contains` receive a list of typed Spotify URI objects (`saveOne`, `removeOne`, and `containsOne` receive a single object, respectively). Each URI object takes a Spotify ID, for example `TrackUri('trackId')`.
 
 ### `AuthorizationScope.user`
 
@@ -10,28 +14,33 @@ spotify.me.get()
 ### `AuthorizationScope.playlist`
 
 ```dart
-spotify.playlists.followedBy()
-spotify.playlists.me()
-spotify.users.playlist()
-spotify.playlists.followPlaylist()
-spotify.playlists.unfollowPlaylist()
+spotify.me.playlists.saved()
+spotify.me.playlists.create()
 spotify.playlists.addTrack()
 spotify.playlists.addTracks()
-spotify.playlists.createPlaylist()
 spotify.playlists.updatePlaylist()
-spotify.playlists.removePlaylist()
-spotify.playlists.createPlaylist()
 spotify.playlists.removeTrack()
 spotify.playlists.removeTracks()
 spotify.playlists.replace()
+spotify.playlists.clear()
 spotify.playlists.reorder()
 spotify.playlists.updatePlaylistImage()
+
+// With PlaylistUri
+spotify.me.library.contains()
+spotify.me.library.containsOne()
+spotify.me.library.save()
+spotify.me.library.saveOne()
+spotify.me.library.remove()
+spotify.me.library.removeOne()
 ```
+
 ### `AuthorizationScope.images`
 
 ```dart
 spotify.playlists.updatePlaylistImage()
 ```
+
 ### `AuthorizationScope.connect`
 
 ```dart
@@ -44,48 +53,56 @@ spotify.player.seek()
 spotify.player.volume()
 spotify.player.shuffle()
 spotify.player.repeat()
-spotify.player.startOrResume()
+spotify.player.startWithTracks()
+spotify.player.startWithContext()
+spotify.player.resume()
 spotify.player.addToQueue()
 spotify.player.currentlyPlaying()
 spotify.player.queue()
 spotify.player.transfer()
 ```
+
 ### `AuthorizationScope.library`
 
 ```dart
-spotify.me.savedEpisodes()
-spotify.me.containsSavedEpisodes()
-spotify.me.savedAlbums()
-spotify.me.containsSavedAlbums()
-spotify.tracksMe.contains()
-spotify.tracksMe.containsOne()
-spotify.tracksMe.saved()
-spotify.me.removeAlbums()
-spotify.me.removeEpisodes()
-spotify.me.saveEpisodes()
-spotify.me.saveAlbums()
-spotify.tracksMe.saveOne()
-spotify.tracksMe.save()
-spotify.tracksMe.remove()
-spotify.tracksMe.removeOne()
+spotify.me.albums.saved()
+spotify.me.tracks.saved()
+spotify.me.episodes.saved()
+spotify.me.audiobooks.saved()
+spotify.me.shows.saved()
+
+// With AlbumUri, TrackUri, EpisodeUri, AudiobookUri, or ShowUri
+spotify.me.library.contains()
+spotify.me.library.containsOne()
+spotify.me.library.save()
+spotify.me.library.saveOne()
+spotify.me.library.remove()
+spotify.me.library.removeOne()
 ```
+
 ### `AuthorizationScope.listen`
 
 ```dart
 spotify.episodes.get()
-spotify.episodes.list()
 spotify.shows.get()
-spotify.shows..list()
 spotify.shows.episodes()
+spotify.chapters.get()
+spotify.audiobooks.chapters()
 spotify.me.topTracks()
 spotify.me.topArtists()
-spotify.player.currentlyPlaying()
+spotify.me.recentlyPlayed()
 ```
+
 ### `AuthorizationScope.follow`
 
 ```dart
-spotify.me.isFollowing()
 spotify.me.following()
-spotify.me.follow()
-spotify.me.unfollow()
+
+// With ArtistUri or UserUri
+spotify.me.library.contains()
+spotify.me.library.containsOne()
+spotify.me.library.save()
+spotify.me.library.saveOne()
+spotify.me.library.remove()
+spotify.me.library.removeOne()
 ```
